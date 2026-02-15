@@ -11,7 +11,7 @@ Bienvenido a la página de la Wiki dedicada al análisis de complejidad de bubbl
 ---
 
 ## Introducción
-El objetivo de este análisis es evaluar el rendimiento experimental de tres algoritmos fundamentales de ordenamiento y comparar los resultados obtenidos con sus complejidades asintóticas teóricas ($O(n^2)$ y $O(n \log n)$).
+El objetivo de este análisis es evaluar el rendimiento experimental de tres algoritmos fundamentales de ordenamiento y comparar los resultados obtenidos con sus complejidades asintóticas teóricas ($O(n^2)$ y $$O(n \log n)$$).
 
 ## Algoritmos Analizados
 *   **Bubble Sort:** Algoritmo de intercambio con complejidad teórica $O(n^2)$.
